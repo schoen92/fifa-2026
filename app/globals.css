@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0b3d2e;
+  --foreground: #f4fbf7;
+  --pitch-dark: #08291f;
+  --pitch: #0e4d38;
+  --pitch-light: #156347;
+  --gold: #f3c623;
+  --card: #ffffff;
+  --card-foreground: #102a20;
+  --muted: #6b8579;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-pitch-dark: var(--pitch-dark);
+  --color-pitch: var(--pitch);
+  --color-pitch-light: var(--pitch-light);
+  --color-gold: var(--gold);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-muted: var(--muted);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: radial-gradient(
+      circle at top,
+      var(--pitch-light) 0%,
+      var(--pitch) 45%,
+      var(--pitch-dark) 100%
+    )
+    fixed;
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+}
+
+.card {
+  background: var(--card);
+  color: var(--card-foreground);
+  border-radius: 1rem;
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.35);
+}
+
+.scrollbar-thin {
+  scrollbar-width: thin;
+}
